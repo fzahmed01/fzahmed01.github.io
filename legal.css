@@ -1,4 +1,4 @@
-/* Shared look for the Impressum and privacy pages. Same palette as index.html; system fonts only, so these pages load nothing from third parties. */
+/* Shared look for the Impressum and privacy pages. Same palette and self-hosted fonts as index.html; nothing loads from third parties. */
 :root {
   --bg: #F2F5F4; --surface: #FFFFFF; --ink: #0D2A2C; --muted: #4A6466; --line: #CBD8D6; --accent: #0B7A6E; --spark: #B87500;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
