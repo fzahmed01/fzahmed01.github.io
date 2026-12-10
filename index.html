@@ -116,16 +116,6 @@ a.card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .card .go { margin-top: auto; font-size: .85rem; font-weight: 600; color: var(--accent); }
 
 /* Services */
-.fit { margin-bottom: clamp(2.5rem, 5vw, 3.5rem); padding: clamp(1.4rem, 3vw, 2rem); background: var(--accent-soft); border-radius: var(--radius); }
-.fit-lead { margin-top: .5rem; max-width: 46rem; }
-.fit-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
-.fit-cta p { color: var(--muted); font-size: .92rem; max-width: 30rem; }
-.fit ul { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem clamp(1.25rem, 3vw, 2rem); }
-.fit li { padding-left: 1rem; border-left: 3px solid var(--accent); }
-.fit h3 { font-size: 1.02rem; font-weight: 700; }
-.fit li p { color: var(--muted); font-size: .9rem; margin-top: .15rem; }
-@media (max-width: 760px) { .fit ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 460px) { .fit ul { grid-template-columns: 1fr; } }
 .services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.75rem, 3vw, 2.5rem) clamp(2rem, 5vw, 4rem); }
 @media (max-width: 700px) { .services { grid-template-columns: 1fr; } }
 .svc { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem; }
@@ -265,22 +255,6 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .85rem; displ
   <section class="block" id="services">
     <div class="sec-head"><p class="label">How I help</p><h2>From funding idea to delivered impact.</h2>
       <p class="intro">Winning EU funding takes more than a well-written proposal. You need to spot the right calls early, follow a clear funding strategy, build a project that stands out and, once funded, deliver it without surprises. I support you at every one of those stages.</p></div>
-    <div class="fit">
-      <p class="label">Finding the right programme</p>
-      <p class="fit-lead">Choosing the right instrument comes down to six questions. A mismatch between project and programme is one of the most common reasons good applications fail.</p>
-      <ul>
-        <li><h3>How mature is it?</h3><p>Technology readiness level (TRL)</p></li>
-        <li><h3>How big is the investment?</h3><p>Budget and financing volume</p></li>
-        <li><h3>Who needs to be on board?</h3><p>Consortium or single applicant</p></li>
-        <li><h3>What can you co-fund?</h3><p>Own contribution and cash flow</p></li>
-        <li><h3>Does it fit EU priorities?</h3><p>Strategic and policy alignment</p></li>
-        <li><h3>When, and under which rules?</h3><p>Timeline and regulatory context</p></li>
-      </ul>
-      <div class="fit-cta">
-        <a class="btn primary" href="funding-fit-check.pdf" download>Download the free fit check (PDF)</a>
-        <p>A one-page checklist to test your idea against these six questions before you write a word.</p>
-      </div>
-    </div>
     <div class="services">
       <div class="svc"><span class="step">1</span><div><h3>Funding strategy &amp; proposals</h3><p>Starting from your long-term goal, not the call. I shape the concept, build the consortium and write proposals evaluators can score with confidence. I specialise in Horizon Europe and the LIFE Programme.</p></div></div>
       <div class="svc"><span class="step">2</span><div><h3>Project management</h3><p>Grant Agreement preparation and amendments, work-package leadership, budget, risk and partner management, deliverables and periodic reporting to the European Commission. PRINCE2 certified.</p></div></div>
