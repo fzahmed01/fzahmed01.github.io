@@ -1,13 +1,13 @@
 /* Shared look for the Impressum and privacy pages. Same palette and self-hosted fonts as index.html; nothing loads from third parties. */
 :root {
-  --bg: #F2F5F4; --surface: #FFFFFF; --ink: #0D2A2C; --muted: #4A6466; --line: #CBD8D6; --accent: #0B7A6E; --spark: #B87500;
+  --bg: #F3F5F8; --surface: #FFFFFF; --ink: #0F1F4B; --muted: #4B5A7A; --line: #CED6E2; --accent: #0B7A6E; --spark: #D9A400;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "Public Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --gutter: clamp(1rem, 4vw, 2.5rem);
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0B1A1B; --surface: #102426; --ink: #E4EEEC; --muted: #9AB3B1; --line: #23403F; --accent: #3CC7B3; --spark: #F2B33D; color-scheme: dark; }
+  :root { --bg: #0A1426; --surface: #111D34; --ink: #E6EBF5; --muted: #9DA9C2; --line: #24324D; --accent: #3CC7B3; --spark: #F5C518; color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1.0625rem; line-height: 1.65; padding-inline: var(--gutter); }
