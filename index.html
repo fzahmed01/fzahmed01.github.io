@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="Fayaz Ahmed · EU Funding &amp; Innovation">
 <meta property="og:description" content="I help companies, research organisations and public authorities find, win and run EU funding.">
-<meta property="og:image" content="photo.jpg">
+<meta property="og:image" content="hero.jpg">
 <title>Fayaz Ahmed</title>
 <meta name="description" content="Fayaz Ahmed helps organisations secure and deliver EU-funded innovation: funding strategy, Horizon Europe and LIFE proposals, consortium building and project management, with deep expertise in clean energy.">
 <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -80,8 +80,11 @@ p { margin: 0; }
 .btn.primary { background: var(--accent); color: var(--bg); }
 .btn.ghost { color: var(--accent); }
 .btn:hover { transform: translateY(-2px); }
+.proof { margin-top: 1.4rem; font-size: .92rem; color: var(--muted); max-width: 38rem; }
+.proof a { font-weight: 600; }
+.proof-tag { display: inline-block; margin-right: .4rem; vertical-align: .1em; font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--spark-ink); border: 1px solid var(--spark); border-radius: 999px; padding: .1rem .55rem; }
 .portrait { margin: 0; position: relative; aspect-ratio: 4 / 5; max-width: 100%; border-radius: 1.25rem; overflow: hidden; background: #FFFFFF; border: 1px solid var(--line); box-shadow: 0 24px 48px -24px rgba(15, 31, 75, .3); }
-.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
 @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } .portrait { width: min(100%, 18rem); aspect-ratio: 1 / 1; order: -1; } }
 @media (max-width: 480px) { .stats { grid-template-columns: 1fr; gap: .9rem; } }
 
@@ -92,18 +95,10 @@ section.block { padding-block: clamp(3.5rem, 7vw, 5.5rem); border-top: 1px solid
 .sec-head .intro { grid-column: 2; color: var(--muted); max-width: 44rem; font-size: 1.08rem; margin-top: .6rem; }
 @media (max-width: 700px) { .sec-head { grid-template-columns: 1fr; } .sec-head .intro { grid-column: 1; } }
 
-/* EU funding */
-.eu { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
-.eu .copy { display: grid; gap: 1.1rem; max-width: 42rem; }
-.eu .copy p:first-child { font-size: 1.2rem; line-height: 1.55; }
-.eu .copy p + p { color: var(--muted); }
-.chips { list-style: none; margin: .8rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-.chips li { border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: .35rem .85rem; font-size: .9rem; font-weight: 500; }
-@media (max-width: 760px) { .eu { grid-template-columns: 1fr; } }
 
 /* Card grids: programmes and audiences share one look */
 .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
-.programmes { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+
 @media (max-width: 1000px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; display: flex; flex-direction: column; gap: .6rem; min-width: 0; color: inherit; text-decoration: none; }
@@ -112,9 +107,16 @@ a.card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .card .tag { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .card h3 { font-size: 1.3rem; font-weight: 800; letter-spacing: -.01em; }
 .card p { color: var(--muted); font-size: .95rem; }
-.card ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; display: grid; gap: .2rem; }
-.card .note { margin-top: auto; padding-top: .8rem; border-top: 1px solid var(--line); font-size: .9rem; }
+
+
 .card .go { margin-top: auto; font-size: .85rem; font-weight: 600; color: var(--accent); }
+
+.audiences { list-style: none; margin: clamp(2rem, 4vw, 2.75rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem clamp(1.25rem, 3vw, 2rem); }
+.audiences li { padding-left: 1rem; border-left: 3px solid var(--accent); }
+.audiences .tag { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.audiences p { color: var(--muted); font-size: .93rem; margin-top: .3rem; }
+@media (max-width: 1000px) { .audiences { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .audiences { grid-template-columns: 1fr; } }
 
 /* Services */
 .services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.75rem, 3vw, 2.5rem) clamp(2rem, 5vw, 4rem); }
@@ -188,11 +190,10 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .85rem; displ
     <a class="brand" href="#top">Fayaz Ahmed<span>.</span></a>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#eu-funding">EU funding</a></li>
-        <li><a href="#who">Who it's for</a></li>
-        <li><a href="#services">How I help</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#events">Events</a></li>
+        <li><a href="#services">How I help</a></li>
+        <li><a href="#eu-funding">EU funding</a></li>
         <li><a href="#about">About</a></li>
         <li><a class="nav-cta" href="#contact">Contact</a></li>
       </ul>
@@ -209,60 +210,17 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .85rem; displ
       <dl class="stats">
         <div><dt>9+ years</dt><dd>across research, innovation and the energy sector</dd></div>
         <div><dt>5 years</dt><dd>delivering EU-funded projects end to end</dd></div>
-        <div><dt>5 countries</dt><dd>worked in so far, now based in Germany</dd></div>
+        <div><dt>€21M+</dt><dd>EU funding in projects I’ve managed or helped win</dd></div>
       </dl>
       <div class="ctas">
         <a class="btn primary" href="https://calendly.com/fzahmed01/intro-call" target="_blank" rel="noopener">Book a free 30-min call</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/fzahmed01" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
+      <p class="proof"><span class="proof-tag">Speaker</span> Sustainable Places 2025, Milan: scaling energy communities across Europe. <a href="#events">See events</a></p>
     </div>
     <figure class="portrait">
-      <img src="photo.jpg" alt="Fayaz Ahmed" width="800" height="1000">
+      <img src="hero.jpg" alt="Fayaz Ahmed in a blazer at a European Commission BRIDGE event" width="400" height="500">
     </figure>
-  </section>
-
-  <section class="block" id="eu-funding">
-    <div class="sec-head"><p class="label">EU funding</p><h2>Why EU funding matters.</h2></div>
-    <div class="eu">
-      <div class="copy">
-        <p>The EU invests heavily in innovation, competitiveness and sustainability through its funding programmes. Horizon Europe, the Innovation Fund, LIFE and the Connecting Europe Facility (CEF) back everything from research and industrial change to major infrastructure across Member States.</p>
-        <p>Each programme serves clear policy goals. Knowing how the calls are built and what the Commission wants to achieve is what turns one-off grant applications into a coherent innovation and investment strategy.</p>
-      </div>
-      <div>
-        <p class="label">What the EU is funding</p>
-        <ul class="chips">
-          <li>Green transition</li><li>Digitalisation</li><li>Energy resilience</li><li>Sustainable mobility</li><li>Industrial leadership</li>
-        </ul>
-      </div>
-    </div>
-    <div class="cards programmes">
-      <a class="card" href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en" target="_blank" rel="noopener"><span class="tag">Research &amp; innovation</span><h3>Horizon Europe</h3><p>The EU's main research and innovation programme for 2021–2027, with an indicative budget of €93.5 billion.</p><span class="go">Official page ↗</span></a>
-      <a class="card" href="https://climate.ec.europa.eu/eu-action/eu-funding-climate-action/innovation-fund_en" target="_blank" rel="noopener"><span class="tag">Low-carbon technologies</span><h3>Innovation Fund</h3><p>Funds innovative low-carbon technologies that help Europe reach climate neutrality.</p><span class="go">Official page ↗</span></a>
-      <a class="card" href="https://cinea.ec.europa.eu/programmes/life_en" target="_blank" rel="noopener"><span class="tag">Environment &amp; climate</span><h3>LIFE Programme</h3><p>The EU's funding instrument for the environment and climate action, running since 1992.</p><span class="go">Official page ↗</span></a>
-      <a class="card" href="https://cinea.ec.europa.eu/programmes/connecting-europe-facility_en" target="_blank" rel="noopener"><span class="tag">Infrastructure</span><h3>Connecting Europe Facility</h3><p>Supports transport, energy and digital networks that connect Europe.</p><span class="go">Official page ↗</span></a>
-    </div>
-  </section>
-
-  <section class="block" id="who">
-    <div class="sec-head"><p class="label">Who it's for</p><h2>Funding routes for every kind of organisation.</h2></div>
-    <div class="cards">
-      <article class="card"><span class="tag">SMEs &amp; start-ups</span><h3>Scale what you've built</h3><ul><li>Collaborative R&amp;D projects</li><li>Cascade funding open calls</li><li>Innovation acceleration support</li><li>First industrial deployment</li></ul><p class="note">Horizon Europe, the EIC and cascade calls suit fast-growing SMEs taking new solutions to market.</p></article>
-      <article class="card"><span class="tag">Industry</span><h3>Invest at scale</h3><ul><li>Large demonstration projects</li><li>Industrial decarbonisation</li><li>Infrastructure and energy transition</li><li>Public-private partnerships</li></ul><p class="note">Major investments that need a close fit with EU industrial and climate policy.</p></article>
-      <article class="card"><span class="tag">Research &amp; universities</span><h3>Lead the science</h3><ul><li>Collaborative research</li><li>Technology validation</li><li>Knowledge transfer</li></ul><p class="note">Research organisations sit at the heart of Horizon Europe consortia.</p></article>
-      <article class="card"><span class="tag">Public authorities</span><h3>Develop your territory</h3><ul><li>Infrastructure</li><li>Environmental management</li><li>Energy efficiency</li><li>Regional innovation strategies</li></ul><p class="note">Long-term territorial development in line with EU goals.</p></article>
-    </div>
-  </section>
-
-  <section class="block" id="services">
-    <div class="sec-head"><p class="label">How I help</p><h2>From funding idea to delivered impact.</h2>
-      <p class="intro">Winning EU funding takes more than a well-written proposal. You need to spot the right calls early, follow a clear funding strategy, build a project that stands out and, once funded, deliver it without surprises. I support you at every one of those stages.</p></div>
-    <div class="services">
-      <div class="svc"><span class="step">1</span><div><h3>Funding strategy &amp; proposals</h3><p>Starting from your long-term goal, not the call. I shape the concept, build the consortium and write proposals evaluators can score with confidence. I specialise in Horizon Europe and the LIFE Programme.</p></div></div>
-      <div class="svc"><span class="step">2</span><div><h3>Project management</h3><p>Grant Agreement preparation and amendments, work-package leadership, budget, risk and partner management, deliverables and periodic reporting to the European Commission. PRINCE2 certified.</p></div></div>
-      <div class="svc"><span class="step">3</span><div><h3>Exploitation &amp; business models</h3><p>Turning project results into business models and exploitation routes that last beyond the grant, backed by market research and techno-economic assessment.</p></div></div>
-      <div class="svc"><span class="step">4</span><div><h3>Impact, stakeholders &amp; policy</h3><p>Engaging industry, public bodies, communities and regulators to drive uptake and replication, and keeping impact claims aligned with EU policy priorities.</p></div></div>
-    </div>
-    <p class="ai-note"><span class="label">Growing with AI</span> I use AI tools for faster call scouting, programme analysis and proposal drafting, and I'm extending my reach beyond Horizon Europe and LIFE to the wider EU funding landscape, including the EIC, Digital Europe, Interreg and cascade funding.</p>
   </section>
 
   <section class="block" id="projects">
@@ -310,6 +268,35 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .85rem; displ
         </div>
       </article>
     </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="sec-head"><p class="label">How I help</p><h2>From funding idea to delivered impact.</h2>
+      <p class="intro">Winning EU funding takes more than a well-written proposal. You need to spot the right calls early, follow a clear funding strategy, build a project that stands out and, once funded, deliver it without surprises. I support you at every one of those stages.</p></div>
+    <div class="services">
+      <div class="svc"><span class="step">1</span><div><h3>Funding strategy &amp; proposals</h3><p>Starting from your long-term goal, not the call. I shape the concept, build the consortium and write proposals evaluators can score with confidence. I specialise in Horizon Europe and the LIFE Programme.</p></div></div>
+      <div class="svc"><span class="step">2</span><div><h3>Project management</h3><p>Grant Agreement preparation and amendments, work-package leadership, budget, risk and partner management, deliverables and periodic reporting to the European Commission. PRINCE2 certified.</p></div></div>
+      <div class="svc"><span class="step">3</span><div><h3>Exploitation &amp; business models</h3><p>Turning project results into business models and exploitation routes that last beyond the grant, backed by market research and techno-economic assessment.</p></div></div>
+      <div class="svc"><span class="step">4</span><div><h3>Impact, stakeholders &amp; policy</h3><p>Engaging industry, public bodies, communities and regulators to drive uptake and replication, and keeping impact claims aligned with EU policy priorities.</p></div></div>
+    </div>
+    <p class="ai-note"><span class="label">Growing with AI</span> I use AI tools for faster call scouting, programme analysis and proposal drafting, and I'm extending my reach beyond Horizon Europe and LIFE to the wider EU funding landscape, including the EIC, Digital Europe, Interreg and cascade funding.</p>
+  </section>
+
+  <section class="block" id="eu-funding">
+    <div class="sec-head"><p class="label">EU funding</p><h2>Funding routes for every kind of organisation.</h2>
+      <p class="intro">Horizon Europe, the Innovation Fund, LIFE and the Connecting Europe Facility (CEF) back everything from research and industrial change to major infrastructure. Each serves clear policy goals, and knowing what the Commission wants to achieve is what turns one-off applications into a coherent funding strategy.</p></div>
+    <div class="cards">
+      <a class="card" href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en" target="_blank" rel="noopener"><span class="tag">Research &amp; innovation</span><h3>Horizon Europe</h3><p>The EU's main research and innovation programme for 2021–2027, with an indicative budget of €93.5 billion.</p><span class="go">Official page ↗</span></a>
+      <a class="card" href="https://climate.ec.europa.eu/eu-action/eu-funding-climate-action/innovation-fund_en" target="_blank" rel="noopener"><span class="tag">Low-carbon technologies</span><h3>Innovation Fund</h3><p>Funds innovative low-carbon technologies that help Europe reach climate neutrality.</p><span class="go">Official page ↗</span></a>
+      <a class="card" href="https://cinea.ec.europa.eu/programmes/life_en" target="_blank" rel="noopener"><span class="tag">Environment &amp; climate</span><h3>LIFE Programme</h3><p>The EU's funding instrument for the environment and climate action, running since 1992.</p><span class="go">Official page ↗</span></a>
+      <a class="card" href="https://cinea.ec.europa.eu/programmes/connecting-europe-facility_en" target="_blank" rel="noopener"><span class="tag">Infrastructure</span><h3>Connecting Europe Facility</h3><p>Supports transport, energy and digital networks that connect Europe.</p><span class="go">Official page ↗</span></a>
+    </div>
+    <ul class="audiences">
+      <li><span class="tag">SMEs &amp; start-ups</span><p>Collaborative R&amp;D, cascade calls and EIC support to take new solutions to market.</p></li>
+      <li><span class="tag">Industry</span><p>Large demonstrations, industrial decarbonisation and energy-transition investments aligned with EU climate policy.</p></li>
+      <li><span class="tag">Research &amp; universities</span><p>Collaborative research, technology validation and knowledge transfer at the heart of Horizon Europe consortia.</p></li>
+      <li><span class="tag">Public authorities</span><p>Infrastructure, energy efficiency and regional innovation strategies for long-term territorial development.</p></li>
+    </ul>
   </section>
 
   <section class="block" id="about">
