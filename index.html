@@ -135,7 +135,7 @@ a.card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .status.done { background: color-mix(in srgb, var(--muted) 15%, transparent); color: var(--muted); }
 
 /* Events */
-.events { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.events { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .event { padding: 0; overflow: hidden; gap: 0; }
 .event .media { margin: 0; position: relative; overflow: hidden; aspect-ratio: 3 / 2; background: var(--accent-soft); }
 .event .media img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -146,6 +146,7 @@ a.card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .event.featured .body { justify-content: center; padding: clamp(1.5rem, 3vw, 2.25rem); }
 .event.featured h3 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
 @media (max-width: 860px) {
+  .events { grid-template-columns: 1fr; }
   .event.featured { grid-template-columns: 1fr; }
   .event.featured .media { aspect-ratio: 16 / 9; }
 }
@@ -249,6 +250,14 @@ footer { padding-block: 2rem 3rem; color: var(--muted); font-size: .85rem; displ
           <span class="tag">Speaker · Milan, Italy · 2025</span>
           <h3>Sustainable Places 2025</h3>
           <p>On stage for R2M Solution, I set out three priorities for scaling energy communities across Europe: simplify and harmonise the rules, expand finance that fits community energy, and put cities, citizens and SMEs at the heart of the energy transition.</p>
+        </div>
+      </article>
+      <article class="card event">
+        <figure class="media"><img src="events/sustainable-places-2026.webp" alt="Group photo of delegates at Sustainable Places 2026 in Luxembourg" width="1280" height="854" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag">Participant · Luxembourg · Dec 2026</span>
+          <h3>Sustainable Places 2026</h3>
+          <p>My second Sustainable Places with R2M Solution: three days, 500+ delegates, around 150 EU projects and 43 workshops and sessions helping EU-funded solutions move from pilots to broad deployment.</p>
         </div>
       </article>
       <article class="card event">
