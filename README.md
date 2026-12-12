@@ -4,4 +4,3 @@ Personal website of Fayaz Ahmed, EU funding & innovation consultant. Live at htt
 
 - `index.html`: the whole site (single file, no build step)
 - `portrait-studio.jpg`: hero photo (background replaced with the site colour)
-- `photo.jpg`: previous profile photo, not currently used
